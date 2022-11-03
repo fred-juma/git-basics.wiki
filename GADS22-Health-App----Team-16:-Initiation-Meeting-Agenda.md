@@ -3,7 +3,7 @@
 <details>
    <summary>1. Welcome Members</summary>
 
-<details>
+</details>
 
 <details>
   <summary>2. Members introduction</summary>
