@@ -14,7 +14,8 @@
   - Accomodative
   - Responsive / Active
   - Open Communication
-<details>
+
+</details>
 
 3. Project brief
 - What is expected of the project team:
