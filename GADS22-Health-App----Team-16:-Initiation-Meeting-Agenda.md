@@ -40,8 +40,12 @@
     | 23rd Nov - 30th Nov | Final Reporting, Final Demo, Final Product Submission   | 30h Nov 2022  |
                            
    - Poll on standup frequency and time. Proposed every 2 days.
-Collaboration tools used in the project (Google meet for calls, github for all project documentation and cobe repository, whatsapp group??)
-  - Demo Github project and issues ()
+   - Collaboration tools used in the project:
+        - Google meet for calls
+        - Github for all project documentation and code repository
+        - GADS community platform for messaging
+        - Whatsapp group??
+   - Demo Github project and issues
 
 4. Brainstorm on Project details
   - Project idea
