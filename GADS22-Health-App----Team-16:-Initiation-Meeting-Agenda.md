@@ -25,6 +25,7 @@
       - Coordinate weekly presentations
       - Track activities progress
       - Track members participation
+      - Maintain the code repository
       - Report project progress and members participation to GADS supervisors
   - Role of members
       - Active participation in all project activities and meetings
