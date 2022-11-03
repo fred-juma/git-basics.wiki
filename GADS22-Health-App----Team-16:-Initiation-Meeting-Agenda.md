@@ -15,10 +15,10 @@
   - Final product: health app 
   - Project idea, name and details. 
   - Project Timelines
-    | Column 1 Header | Column 2 Header | Column 3 Header |
-    | --------------- | --------------- | --------------- |
-    | Row 1 Column 1 | Row 1 Column 2 | Row 1 Column 3 |
-    | Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 |
+    | Date               | Deliverable        | Deadline        |
+    | ---------------    | ---------------    | --------------- |
+    | 1st Nov - 7th Nov  |  Idea generation   | 7th Nov 2022
+    | 8th Nov - 14th Nov | Progress Reporting | Row 2 Column 3 |
     | Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 |
   - Collaboration tools used in the project (Google meet for calls, github for all project documentation and cobe repository, whatsapp group??)
   - Demo Github project and issues ()
