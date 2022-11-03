@@ -59,17 +59,17 @@
   - Project Manager 
   - Team Leads:
     - Development: 
-        - Steer the application development including database and related services
+        - Steer the application development including UI/UX, database and related services
         - Spearhead the application architecture
-        - Create issues / backlogs
+        - Create issues / backlogs / features
         - Allocate tasks to members and ensure task completion
         - Perform code reviews, tests and merge into the main branch
         - Closely coordinate with the Infrastructure team on app deployment
     - Infrastructure:
-       - Steer the development and deployment of the app infrastructure 
+       - Steer the development and deployment of the app infrastructure including hosts, LB, VPC, Monitoring etc.
        - Spearhead the infrastructure architecture
        - Allocate tasks to members and ensure task conpletion
-       - Create issues / backlog 
+       - Create issues / backlogs / features 
        - Perform code reviews, tests and merge into the main branch
        - Closely coordinate with the development team on app deployment
    
