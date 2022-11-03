@@ -15,10 +15,12 @@
   - Final product: health app 
   - Project idea, name and details. 
   - Project Timelines
-    | Date               | Deliverable        | Due Date       |
-    | ---------------    | ---------------    | --------------- |
-    | 1st Nov - 7th Nov  |  Idea generation   | 7th Nov 2022
-    | 8th Nov - 14th Nov | Progress Reporting & Weekly demo| Row 2 Column 3 |
+    | Date                | Deliverable                                             | Due Date      |
+    | ---------------     | --------------------------------------------------------|---------------|
+    | 1st Nov - 7th Nov   | Project initiation &Idea generation                     | 7th Nov 2022  |
+    | 8th Nov - 14th Nov  | Progress Reporting & Weekly demo                        | 14th nov 2022 |
+    | 15th Nov - 22nd Nov | Progress Reporting & Weekly demo                        | 22nd nov 2022 |
+    | 23rd Nov - 30th Nov | Final Reporting, Final Demo, Final Product Submission   | 30h Nov 2022  |
                            
 
     | Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 |
