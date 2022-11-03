@@ -89,6 +89,7 @@
             - Pull Request
             - Upstream Management
             - Squashing and Merging
+            - Readme and Markdown
        - Review the content and features for presentation to the GADS supervisors.
 
 
