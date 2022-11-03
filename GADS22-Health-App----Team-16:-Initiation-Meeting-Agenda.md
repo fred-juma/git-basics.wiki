@@ -1,13 +1,13 @@
 #### Agenda 
-1. Welcome Memebrs
+* Welcome Members
 
-2. Members Introduction
+* Members Introduction
 - Name
 - Learning Track
 - Strengths (tech stack)
 - Expectations for the project phase
 
-3. Project brief
-- 
+* Project brief
+- What is expected of the project team:
 
 
