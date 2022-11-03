@@ -1,16 +1,25 @@
 #### Agenda 
 1. Welcome Members
 
-2. Members Introduction
+2. Members introduction
 - Name
-- Learning Track
+- Learning track
 - Strengths (tech stack)
-- Expectations for the project phase
+- Member expectations for the project phase
 
 3. Project brief
 - What is expected of the project team:
-  - End goal of the project: determine qualification and eligibility for certification subscription
-  - Role of Project Manager
+  - End goal of the project:
+      - Gateway to qualification and eligibility for certification voucher
+      - Showcase for potential future opportunities
+  - Role of Project Manager:
+      - Coordinate member activities
+      - Coordinate the by-weekly sprints
+      - Coordinate standup meetings
+      - Coordinate weekly presentations
+      - Track activities progress
+      - Track members participation
+      - Report project progress and members participation to GADS supervisors
   - Role of members
   - Final product: health app 
   - Project idea, name and details. 
@@ -22,8 +31,6 @@
     | 15th Nov - 22nd Nov | Progress Reporting & Weekly demo                        | 22nd nov 2022 |
     | 23rd Nov - 30th Nov | Final Reporting, Final Demo, Final Product Submission   | 30h Nov 2022  |
                            
-
-    | Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 |
   - Collaboration tools used in the project (Google meet for calls, github for all project documentation and cobe repository, whatsapp group??)
   - Demo Github project and issues ()
 
