@@ -6,6 +6,11 @@
 - Learning track
 - Strengths (tech stack)
 - Member expectations for the project phase
+- Code of conduct:
+  - Respectful
+  - Accomodative
+  - Responsive / Active
+  - Open Communication
 
 3. Project brief
 - What is expected of the project team:
