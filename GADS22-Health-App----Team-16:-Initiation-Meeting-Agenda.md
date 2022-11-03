@@ -77,8 +77,19 @@
 6. Tasks assignement
 
 7. Next meeting schedule and agenda
-   - Proposed schedule: 6th Nov 
-   - Proposed agenda: Review the content / features for presentation to the GADS supervisors.
+   - Proposed schedule: 5 th Nov 
+   - Proposed agenda: 
+       - Demo on github workflow:
+            - Forking
+            - Cloning
+            - branching
+            - Staging
+            - Commiting
+            - Merging
+            - Pull Request
+            - Upstream Management
+            - Squashing and Merging
+       - Review the content and features for presentation to the GADS supervisors.
 
 
 
