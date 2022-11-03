@@ -17,7 +17,7 @@
 
 </details>
 
-</details>
+<details>
    <summary>3. Project brief</summary>
 - What is expected of the project team:
   - End goal of the project:
