@@ -21,8 +21,9 @@
       - Track members participation
       - Report project progress and members participation to GADS supervisors
   - Role of members
+      - Active participation in all project activities and meetings
+      - Active participation in developing the final product
   - Final product: health app 
-  - Project idea, name and details. 
   - Project Timelines
     | Date                | Deliverable                                             | Due Date      |
     | ---------------     | --------------------------------------------------------|---------------|
@@ -31,14 +32,16 @@
     | 15th Nov - 22nd Nov | Progress Reporting & Weekly demo                        | 22nd nov 2022 |
     | 23rd Nov - 30th Nov | Final Reporting, Final Demo, Final Product Submission   | 30h Nov 2022  |
                            
-  - Collaboration tools used in the project (Google meet for calls, github for all project documentation and cobe repository, whatsapp group??)
+   - Poll on standup frequency and time. Proposed every 2 days.
+Collaboration tools used in the project (Google meet for calls, github for all project documentation and cobe repository, whatsapp group??)
   - Demo Github project and issues ()
 
 4. Brainstorm on Project details
-  - Idea
+  - Project idea
   - Application name == repo name
-  - App details (Features)
-  - App architect
+  - Application details (Features)
+  - Application architect
+  - Tooling and technologies
   - Submitted to GADS supervisors via a google forms link.
 
 5. Project member roles assignemt:
@@ -48,7 +51,11 @@
     - Infrastructure
     - Project documentation
 
-6. 
+6. Tasks assignement
+
+7. Next meeting schedule and agenda
+   - Proposed schedule: 6th Nov 
+   - Proposed agenda: Review the content / features for presentation to the GADS supervisors.
 
 
 
