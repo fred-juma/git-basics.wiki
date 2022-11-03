@@ -2,7 +2,9 @@
 
 1. Welcome Members
 
-2. Members introduction
+<details>
+  <summary>2. Members introduction</summary>
+
 - Name
 - Learning track
 - Strengths (tech stack)
@@ -12,6 +14,7 @@
   - Accomodative
   - Responsive / Active
   - Open Communication
+<details>
 
 3. Project brief
 - What is expected of the project team:
