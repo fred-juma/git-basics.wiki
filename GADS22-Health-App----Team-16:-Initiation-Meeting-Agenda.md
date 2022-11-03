@@ -67,7 +67,7 @@ Collaboration tools used in the project (Google meet for calls, github for all p
        - Create issues / backlog 
        - Perform code reviews, tests and merge into the main branch
        - Closely coordinate with the development team on app deployment
-    - Project documentation
+   
 
 6. Tasks assignement
 
