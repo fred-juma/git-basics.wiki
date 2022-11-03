@@ -1,5 +1,5 @@
 #### Agenda 
-          -
+
 1. Welcome Members
 
 2. Members introduction
@@ -58,8 +58,11 @@ Collaboration tools used in the project (Google meet for calls, github for all p
         - Spearhead the application architecture
         - Create issues / backlogs
         - Perform code reviews, tests and merge into the main branch
+        - Closely coordinate with the Infrastructure lead on app deployment
     - Infrastructure:
-       - 
+       - Steer the development and deployment of the app infrastructure 
+       - Spearhead the infrastructure architecture
+       - Create issues / backlog 
     - Project documentation
 
 6. Tasks assignement
