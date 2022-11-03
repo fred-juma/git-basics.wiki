@@ -61,6 +61,7 @@
 
 <details>
    <summary>4. Brainstorm on Project details</summary>
+
   - Project idea
   - Application name == repo name
   - Application details (Features)
@@ -72,6 +73,7 @@
 
 <details>
     <summary>5. Project member roles assignemt:</summary>
+
   - Project Manager 
   - Team Leads:
     - Development: 
