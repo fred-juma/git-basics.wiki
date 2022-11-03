@@ -1,5 +1,5 @@
 #### Agenda 
-* Welcome Members
++ Welcome Members
 
 * Members Introduction
 - Name
