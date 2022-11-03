@@ -1,6 +1,9 @@
 #### Agenda 
 
-1. Welcome Members
+<details>
+   <summary>1. Welcome Members</summary>
+
+<details>
 
 <details>
   <summary>2. Members introduction</summary>
@@ -37,6 +40,7 @@
       - Active participation in developing the final product
   - Final product: health app 
   - Project Timelines
+
     | Date                | Deliverable                                             | Due Date      |
     | ---------------     | --------------------------------------------------------|---------------|
     | 1st Nov - 7th Nov   | Project initiation &Idea generation                     | 7th Nov 2022  |
