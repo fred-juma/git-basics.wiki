@@ -52,8 +52,13 @@ Collaboration tools used in the project (Google meet for calls, github for all p
 5. Project member roles assignemt:
   - Project Manager 
   - Team Leads:
-    - Development
-    - Infrastructure
+    - Development: 
+        - Steer the application development including database and related services
+        - Spearhead the application architecture
+        - Create issues / backlogs
+        - Perform code reviews, tests and merge into the main branch
+    - Infrastructure:
+       - 
     - Project documentation
 
 6. Tasks assignement
