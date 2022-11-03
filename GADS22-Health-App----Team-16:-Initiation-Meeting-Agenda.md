@@ -17,7 +17,8 @@
 
 </details>
 
-3. Project brief
+</details>
+   <summary>3. Project brief</summary>
 - What is expected of the project team:
   - End goal of the project:
       - Gateway to qualification and eligibility for certification voucher
@@ -51,7 +52,10 @@
         - Whatsapp group??
    - Demo Github project and issues
 
-4. Brainstorm on Project details
+</details>
+
+<details>
+   <summary>4. Brainstorm on Project details</summary>
   - Project idea
   - Application name == repo name
   - Application details (Features)
@@ -59,7 +63,10 @@
   - Tooling and technologies
   - Submitted to GADS supervisors via a google forms link.
 
-5. Project member roles assignemt:
+</details>
+
+<details>
+    <summary>5. Project member roles assignemt:</summary>
   - Project Manager 
   - Team Leads:
     - Development: 
@@ -76,11 +83,15 @@
        - Create issues / backlogs / features 
        - Perform code reviews, tests and merge into the main branch
        - Closely coordinate with the development team on app deployment
-   
 
-6. Tasks assignement
+</details>   
 
-7. Next meeting schedule and agenda
+<details>
+   <summary>6. Tasks assignement</summary>
+    - Members volunteer for various tasks
+
+<details>
+  <summary>7. Next meeting schedule and agenda</summary>
    - Proposed schedule: 5 th Nov 
    - Proposed agenda: 
        - Demo on github workflow:
@@ -95,6 +106,8 @@
             - Squashing and Merging
             - Readme and Markdown
        - Review the content and features for presentation to the GADS supervisors.
+
+</details>
 
 
 
